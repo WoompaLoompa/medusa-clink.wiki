@@ -1,12 +1,11 @@
 
-
 Guide for contributing to the CLINK payment plugin.
 
 ## How to Contribute
 
 ### Reporting Bugs
 
-1. Check [existing issues](https://github.com/shocknet/medusa-bitcoin-lightning-payment-module-via-clink/issues)
+1. Check [existing issues](https://github.com/WoompaLoompa/medusa-clink/issues)
 2. Use **Bug Report** template
 3. Include:
    - Medusa version
@@ -16,7 +15,7 @@ Guide for contributing to the CLINK payment plugin.
 
 ### Suggesting Features
 
-1. Check [discussions](https://github.com/shocknet/medusa-bitcoin-lightning-payment-module-via-clink/discussions)
+1. Check [discussions](https://github.com/WoompaLoompa/medusa-clink/discussions)
 2. Use **Feature Request** template
 3. Describe use case
 
@@ -42,7 +41,7 @@ Guide for contributing to the CLINK payment plugin.
 
 ```bash
 # Clone
-git clone https://github.com/shocknet/medusa-bitcoin-lightning-payment-module-via-clink.git
+git clone https://github.com/WoompaLoompa/medusa-clink.git
 
 # Install
 npm install
@@ -136,6 +135,6 @@ docs: update merchant guide
 
 ## Getting Help
 
-- [Discussions](https://github.com/shocknet/medusa-bitcoin-lightning-payment-module-via-clink/discussions)
+- [Discussions](https://github.com/WoompaLoompa/medusa-clink/discussions)
 - [CLINK Protocol](https://clinkme.dev)
 - [Medusa Docs](https://docs.medusajs.com/)
