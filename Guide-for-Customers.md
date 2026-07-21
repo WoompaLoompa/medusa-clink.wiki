@@ -196,7 +196,7 @@ A "satoshi" (sat) is the smallest unit of Bitcoin:
 
 - **Merchant Support**: Contact the store directly
 - **Wallet Issues**: Check your wallet's support
-- **Plugin Issues**: [GitHub Issues](https://github.com/shocknet/medusa-bitcoin-lightning-payment-module-via-clink/issues)
+- **Plugin Issues**: [GitHub Issues](https://github.com/WoompaLoompa/medusa-clink/issues)
 
 ---
 
