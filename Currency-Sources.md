@@ -1,5 +1,4 @@
 
-
 Guide to exchange rate providers for fiat-to-satoshi conversion.
 
 ## Overview
