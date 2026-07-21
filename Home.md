@@ -1,1 +1,79 @@
-Welcome to the medusa-clink wiki!
+# medusa-bitcoin-lightning-payment-module-via-clink
+
+Welcome to the **medusa-bitcoin-lightning-payment-module-via-clink** wiki!
+
+This plugin enables Bitcoin Lightning payments for Medusa eCommerce stores via the [CLINK protocol](https://clinkme.dev).
+
+## Quick Links
+
+- [Getting Started](Getting-Started.md) - Installation and basic setup
+- [Configuration](Configuration.md) - All available options
+- [Subscriptions](Subscriptions.md) - Auto-renewal with nDebit
+- [Currency Sources](Currency-Sources.md) - Exchange rate providers
+- [Troubleshooting](Troubleshooting.md) - Common issues and fixes
+- [Contributing](Contributing.md) - How to contribute
+- [Changelog](Changelog.md) - Version history
+- [FAQ](FAQ.md) - Frequently asked questions
+
+## What is CLINK?
+
+**CLINK** (Common Lightning Interface for Nostr Keys) is a protocol for Lightning Network payments that uses Nostr for transport. Unlike traditional methods, it doesn't require a web server for your Lightning node.
+
+### Benefits
+
+- ⚡ **Instant payments** - Settled in seconds
+- 🔒 **Self-custodial** - Your node, your funds
+- 🌐 **No server required** - Uses Nostr relays
+- 🔐 **Privacy-preserving** - Ephemeral keys for requests
+
+## Getting Started in 3 Steps
+
+### 1. Install
+
+```bash
+npm install medusa-bitcoin-lightning-payment-module-via-clink
+```
+
+### 2. Configure
+
+```typescript
+// medusa-config.ts
+{
+  resolve: "medusa-bitcoin-lightning-payment-module-via-clink",
+  id: "clink",
+  options: {
+    noffer: "noffer1...",  // Your CLINK offer
+    currencySource: "coingecko"
+  }
+}
+```
+
+### 3. Enable
+
+Go to **Settings > Regions** and enable **Lightning (CLINK)**.
+
+## Architecture
+
+```
+┌─────────────┐     ┌─────────────┐     ┌─────────────┐
+│  Customer   │────▶│  Storefront │────▶│   Medusa    │
+│  (Wallet)   │◀────│  (QR Code)  │◀────│  (Plugin)   │
+└─────────────┘     └─────────────┘     └─────────────┘
+                           │                    │
+                           │      Nostr         │
+                           └────────────────────┘
+                                    │
+                           ┌────────────────────┐
+                           │  Merchant's Node   │
+                           │  (Lightning.Pub)   │
+                           └────────────────────┘
+```
+
+## Support
+
+- [GitHub Issues](https://github.com/shocknet/medusa-bitcoin-lightning-payment-module-via-clink/issues)
+- [Discussions](https://github.com/shocknet/medusa-bitcoin-lightning-payment-module-via-clink/discussions)
+
+## License
+
+GPL-3.0
