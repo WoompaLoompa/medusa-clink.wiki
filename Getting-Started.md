@@ -1,5 +1,4 @@
 
-
 Complete guide to install and set up the CLINK payment plugin for Medusa.
 
 ## Prerequisites
@@ -22,7 +21,7 @@ Complete guide to install and set up the CLINK payment plugin for Medusa.
 
 ```bash
 # In your Medusa project root
-npm install medusa-bitcoin-lightning-payment-module-via-clink
+npm install bitcoin-lightning-payment-module-for-medusajs-via-clink
 ```
 
 ### Step 2: Configure medusa-config.ts
@@ -37,7 +36,7 @@ module.exports = defineConfig({
       options: {
         providers: [
           {
-            resolve: "medusa-bitcoin-lightning-payment-module-via-clink",
+            resolve: "bitcoin-lightning-payment-module-for-medusajs-via-clink",
             id: "clink",
             options: {
               // Required: Your CLINK offer string
@@ -102,5 +101,5 @@ npm run dev
 
 ## Need Help?
 
-- [GitHub Issues](https://github.com/shocknet/medusa-bitcoin-lightning-payment-module-via-clink/issues)
-- [Discussions](https://github.com/shocknet/medusa-bitcoin-lightning-payment-module-via-clink/discussions)
+- [GitHub Issues](https://github.com/WoompaLoompa/medusa-clink/issues)
+- [Discussions](https://github.com/WoompaLoompa/medusa-clink/discussions)
