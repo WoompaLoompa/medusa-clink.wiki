@@ -59,7 +59,7 @@ Any CLINK-compatible wallet:
 
 ```bash
 # In your Medusa project root
-npm install medusa-bitcoin-lightning-payment-module-via-clink
+npm install bitcoin-lightning-payment-module-for-medusajs-via-clink
 ```
 
 ### 2. Configure medusa-config.ts
@@ -76,7 +76,7 @@ module.exports = defineConfig({
       options: {
         providers: [
           {
-            resolve: "medusa-bitcoin-lightning-payment-module-via-clink",
+            resolve: "bitcoin-lightning-payment-module-for-medusajs-via-clink",
             id: "clink",
             options: {
               // Required: Your CLINK offer string
@@ -115,7 +115,7 @@ Your `noffer1...` string is like a Lightning address but works without a web ser
 
 1. Download [ShockWallet](https://shockwallet.app)
 2. Create or import your Lightning wallet
-3. Go to **Receive** → **CLINK Offer**
+3. Go to **Menu** → **Static Offer**
 4. Copy the `noffer1...` string
 5. Paste into your Medusa config
 
@@ -294,7 +294,7 @@ Lightning refunds require manual processing.
 
 ## Getting Help
 
-- [GitHub Issues](https://github.com/shocknet/medusa-bitcoin-lightning-payment-module-via-clink/issues)
-- [Discussions](https://github.com/shocknet/medusa-bitcoin-lightning-payment-module-via-clink/discussions)
+- [GitHub Issues](https://github.com/WoompaLoompa/medusa-clink/issues)
+- [Discussions](https://github.com/WoompaLoompa/medusa-clink/discussions)
 - [CLINK Protocol](https://clinkme.dev)
 - [Medusa Documentation](https://docs.medusajs.com/)
