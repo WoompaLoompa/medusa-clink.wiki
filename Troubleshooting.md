@@ -1,3 +1,4 @@
+
 Common issues and solutions for the CLINK payment plugin.
 
 ## Table of Contents
@@ -78,7 +79,7 @@ Common issues and solutions for the CLINK payment plugin.
 
 3. **Verify plugin installation**
    ```bash
-   npm ls medusa-bitcoin-lightning-payment-module-via-clink
+   npm ls bitcoin-lightning-payment-module-for-medusajs-via-clink
    ```
 
 ---
@@ -106,13 +107,13 @@ Common issues and solutions for the CLINK payment plugin.
 
 ### Plugin Not Found
 
-**Error:** `Cannot find module 'medusa-bitcoin-lightning-payment-module-via-clink'`
+**Error:** `Cannot find module 'bitcoin-lightning-payment-module-for-medusajs-via-clink'`
 
 **Solutions:**
 
 1. **Verify installation**
    ```bash
-   npm install medusa-bitcoin-lightning-payment-module-via-clink
+   npm install bitcoin-lightning-payment-module-for-medusajs-via-clink
    ```
 
 2. **Check node_modules**
