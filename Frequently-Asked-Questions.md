@@ -138,13 +138,13 @@ Yes! The architecture supports custom sources. See Contributing guide.
 
 ### Where can I get help?
 
-- [GitHub Issues](https://github.com/shocknet/medusa-bitcoin-lightning-payment-module-via-clink/issues)
-- [Discussions](https://github.com/shocknet/medusa-bitcoin-lightning-payment-module-via-clink/discussions)
+- [GitHub Issues](https://github.com/WoompaLoompa/medusa-clink/issues)
+- [Discussions](https://github.com/WoompaLoompa/medusa-clink/discussions)
 - [CLINK Protocol](https://clinkme.dev)
 
 ### How do I report a bug?
 
-1. Check [existing issues](https://github.com/shocknet/medusa-bitcoin-lightning-payment-module-via-clink/issues)
+1. Check [existing issues](https://github.com/WoompaLoompa/medusa-clink/issues)
 2. Create new issue with:
    - Steps to reproduce
    - Expected vs actual behavior
@@ -153,7 +153,7 @@ Yes! The architecture supports custom sources. See Contributing guide.
 
 ### How do I request a feature?
 
-1. Check [discussions](https://github.com/shocknet/medusa-bitcoin-lightning-payment-module-via-clink/discussions)
+1. Check [discussions](https://github.com/WoompaLoompa/medusa-clink/discussions)
 2. Create feature request issue
 3. Describe use case and proposed solution
 
