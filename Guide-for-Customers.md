@@ -36,9 +36,9 @@ You can pay with Lightning using any compatible wallet.
 
 | Wallet | Platform | Notes |
 |--------|----------|-------|
-| Amethyst | Android | Nostr client with Lightning |
-| Electrum | Desktop | With CLINK plugin |
-| Any CLINK wallet | - | Look for "noffer" support |
+| [Amethyst](https://Amethyst.social) | Android | Nostr client with Lightning |
+| [Electrum](https://electrum.com) | Desktop | with [CLINK plugin](https://github.com/BareBits/electrum_clink) |
+| Any [CLINK wallet](https://clinkme.dev/apps.html) | - | Look for `nOffer` support |
 
 ---
 
