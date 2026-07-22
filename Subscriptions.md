@@ -42,7 +42,7 @@ Subscription Due → Plugin sends nDebit request → Wallet auto-pays → Renewa
 
 ```typescript
 {
-  resolve: "bitcoin-lightning-payment-module-for-medusajs-via-clink",
+  resolve: "medusa-plugin-bitcoin-lightning-via-clink",
   id: "clink",
   options: {
     noffer: "noffer1...",
