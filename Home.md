@@ -6,14 +6,16 @@ This plugin enables [Bitcoin](https://Bitcoin.org/Bitcoin.pdf) [Lightning](https
 
 ## Quick Links
 
-- [Getting Started](Getting-Started.md) - Installation and basic setup
-- [Configuration](Configuration.md) - All available options
-- [Subscriptions](Subscriptions.md) - Auto-renewal with nDebit
-- [Currency Sources](Currency-Sources.md) - Exchange rate providers
-- [Troubleshooting](Troubleshooting.md) - Common issues and fixes
-- [Contributing](Contributing.md) - How to contribute
-- [Changelog](Changelog.md) - Version history
-- [FAQ](FAQ.md) - Frequently asked questions
+- [Getting Started](Getting-Started) - Installation and basic setup
+- [Configuration](Configuration) - All available options
+- [Guide for Merchants](Guide-for-Merchants) - Setting up your store
+- [Guide for Customers](Guide-for-Customers) - How to pay
+- [Subscriptions](Subscriptions) - Auto-renewal with nDebit
+- [Currency Sources](Currency-Sources) - Exchange rate providers
+- [Troubleshooting](Troubleshooting) - Common issues and fixes
+- [Contributing](Contributing) - How to contribute
+- [Changelog](Changelog) - Version history
+- [FAQ](Frequently-Asked-Questions) - Frequently asked questions
 
 ## What is CLINK?
 
