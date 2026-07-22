@@ -1,6 +1,6 @@
-# bitcoin-lightning-payment-module-for-medusajs-via-clink
+# medusa-plugin-bitcoin-lightning-via-clink
 
-Welcome to the **bitcoin-lightning-payment-module-for-medusajs-via-clink** wiki!
+Welcome to the **medusa-plugin-bitcoin-lightning-via-clink** wiki!
 
 This plugin enables [Bitcoin](https://Bitcoin.org/Bitcoin.pdf) [Lightning](https://lightning.network) payments for [MedusaJS](https://MedusaJS.com) eCommerce stores via the [CLINK protocol](https://clinkme.dev).
 
@@ -31,7 +31,7 @@ This plugin enables [Bitcoin](https://Bitcoin.org/Bitcoin.pdf) [Lightning](https
 ### 1. Install
 
 ```bash
-npm install bitcoin-lightning-payment-module-for-medusajs-via-clink
+npm install medusa-plugin-bitcoin-lightning-via-clink
 ```
 
 ### 2. Configure
@@ -39,7 +39,7 @@ npm install bitcoin-lightning-payment-module-for-medusajs-via-clink
 ```typescript
 // medusa-config.ts
 {
-  resolve: "bitcoin-lightning-payment-module-for-medusajs-via-clink",
+  resolve: "medusa-plugin-bitcoin-lightning-via-clink",
   id: "clink",
   options: {
     noffer: "noffer1...",  // Your CLINK offer
