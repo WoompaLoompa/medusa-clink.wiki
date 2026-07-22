@@ -7,7 +7,7 @@ Complete reference for all plugin configuration options.
 ```typescript
 // medusa-config.ts
 {
-  resolve: "bitcoin-lightning-payment-module-for-medusajs-via-clink",
+  resolve: "medusa-plugin-bitcoin-lightning-via-clink",
   id: "clink",
   options: {
     noffer: "noffer1...",  // Required
@@ -186,7 +186,7 @@ debug: true
 
 ```typescript
 {
-  resolve: "bitcoin-lightning-payment-module-for-medusajs-via-clink",
+  resolve: "medusa-plugin-bitcoin-lightning-via-clink",
   id: "clink",
   options: {
     // Required
