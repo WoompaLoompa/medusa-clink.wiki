@@ -1,4 +1,4 @@
-
+# Subscription Guide
 
 Complete guide for setting up auto-renewal subscriptions using CLINK Debits (nDebit).
 
@@ -49,7 +49,7 @@ Add to your `medusa-config.ts`:
 
 ```typescript
 {
-  resolve: "medusa-bitcoin-lightning-payment-module-via-clink",
+  resolve: "medusa-plugin-bitcoin-lightning-via-clink",
   id: "clink",
   options: {
     noffer: "noffer1...",
@@ -232,4 +232,4 @@ Yes! Each subscription can have its own nDebit or share one.
 
 - [Merchant Guide](merchant-guide.md)
 - [Customer Guide](customer-guide.md)
-- [GitHub Issues](https://github.com/shocknet/medusa-bitcoin-lightning-payment-module-via-clink/issues)
+- [GitHub Issues](https://github.com/WoompaLoompa/medusa-clink/issues)
