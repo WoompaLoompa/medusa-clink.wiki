@@ -11,9 +11,10 @@ Complete guide to install and set up the CLINK payment plugin for Medusa.
 
 | Wallet | Platform | Link |
 |--------|----------|------|
-| ShockWallet | iOS/Android | [shockwallet.app](https://shockwallet.app) |
+| ShockWallet | iOS/Android/Web | [shockwallet.app](https://shockwallet.app) |
 | Lightning.Pub | Self-hosted | [lightning.pub](https://lightning.pub) |
 | ZEUS | iOS/Android | [zeusln.com](https://zeusln.com) |
+| Electrum | Desktop | requires [plugin](https://github.com/BareBits/electrum_clink) |
 
 ## Installation
 
@@ -21,7 +22,7 @@ Complete guide to install and set up the CLINK payment plugin for Medusa.
 
 ```bash
 # In your Medusa project root
-npm install bitcoin-lightning-payment-module-for-medusajs-via-clink
+npm install medusa-plugin-bitcoin-lightning-via-clink
 ```
 
 ### Step 2: Configure medusa-config.ts
@@ -36,7 +37,7 @@ module.exports = defineConfig({
       options: {
         providers: [
           {
-            resolve: "bitcoin-lightning-payment-module-for-medusajs-via-clink",
+            resolve: "medusa-plugin-bitcoin-lightning-via-clink",
             id: "clink",
             options: {
               // Required: Your CLINK offer string
@@ -68,7 +69,7 @@ module.exports = defineConfig({
 
 1. Download [ShockWallet](https://shockwallet.app)
 2. Create/import your Lightning wallet
-3. Go to **Receive** → **CLINK Offer**
+3. Go to **Menu** → **Static Offer**
 4. Copy the `noffer1...` string
 5. Paste into your config
 
