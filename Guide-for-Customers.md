@@ -29,7 +29,7 @@ You can pay with Lightning using any compatible wallet.
 
 | Wallet | Platform | Download |
 |--------|----------|----------|
-| **ShockWallet** | iOS/Android | [shockwallet.app](https://shockwallet.app) |
+| **ShockWallet** | iOS/Android/Web | [shockwallet.app](https://shockwallet.app) |
 | **ZEUS** | iOS/Android | [zeusln.com](https://zeusln.com) |
 
 ### Also Supported
