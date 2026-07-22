@@ -59,7 +59,7 @@ Any CLINK-compatible wallet:
 
 ```bash
 # In your Medusa project root
-npm install bitcoin-lightning-payment-module-for-medusajs-via-clink
+npm install medusa-plugin-bitcoin-lightning-via-clink
 ```
 
 ### 2. Configure medusa-config.ts
@@ -76,7 +76,7 @@ module.exports = defineConfig({
       options: {
         providers: [
           {
-            resolve: "bitcoin-lightning-payment-module-for-medusajs-via-clink",
+            resolve: "medusa-plugin-bitcoin-lightning-via-clink",
             id: "clink",
             options: {
               // Required: Your CLINK offer string
