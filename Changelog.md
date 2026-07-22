@@ -85,4 +85,4 @@ This project follows [Semantic Versioning](https://semver.org/):
 ## Links
 
 - [GitHub Releases](https://github.com/WoompaLoompa/medusa-clink/releases)
-- [npm Package](https://www.npmjs.com/package/bitcoin-lightning-payment-module-for-medusajs-via-clink)
+- [npm Package](https://www.npmjs.com/package/medusa-plugin-bitcoin-lightning-via-clink)
