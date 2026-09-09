@@ -73,8 +73,10 @@ Go to **Settings > Regions** and enable **Lightning (CLINK)**.
 
 ## Support
 
-- [GitHub Issues](https://github.com/WoompaLoompa/medusa-clink/issues)
-- [Discussions](https://github.com/WoompaLoompa/medusa-clink/discussions)
+- Open GH Issues: https://github.com/WoompaLoompa/medusa-clink/issues
+- GH Discussions: https://github.com/WoompaLoompa/medusa-clink/discussions
+- In Medusa Discord: https://discord.com/channels/876835651130097704/1529853260276437123/1533081096026067014
+- In SN announcement: https://stacker.news/items/1534561/r/06bc1a977d
 
 ## License
 
